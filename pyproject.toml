@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "crop-rows"
+version = "0.1.0"
+description = "Crop-row geometry recovery from a UAV RGB image"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.26",
+  "scipy>=1.11",
+  "matplotlib>=3.8",
+  "pillow>=9",
+]
+
+[project.scripts]
+crop-rows = "crop_rows.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["crop_rows*"]
