@@ -43,9 +43,9 @@ Then:
 python -m crop_rows run --config my_config.json
 ```
 
-## Reference implementation
+## Declaration of generative AI
 
-The reference implementation was written with assistance from Cursor, following the method in the accompanying paper. Outputs were checked against the experiments reported in the paper, and the code was tuned for parallel execution. The author is responsible for the released version.
+During the preparation of this work, the authors used ChatGPT by OpenAI and Cursor AI by Anysphere Inc. for grammar, language editing, and style improvements. The authors reviewed and edited the output as needed and take full responsibility for the content of the published article.
 
 ## Citation
 
