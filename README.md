@@ -43,6 +43,10 @@ Then:
 python -m crop_rows run --config my_config.json
 ```
 
+## Reference implementation
+
+The reference implementation was developed with coding assistance from Cursor AI (Anysphere Inc.), using the Grok 4.7 model. The tool was used to assist with code writing and refinement, following the algorithmic procedures described in the accompanying paper, and the implementation was tuned for parallel execution. The authors reviewed the generated code and checked its outputs against the results reported in this study. The authors retain full responsibility for the implementation and its correctness.
+
 ## Declaration of generative AI
 
 During the preparation of this work, the authors used ChatGPT by OpenAI and Cursor AI by Anysphere Inc. for grammar, language editing, and style improvements. The authors reviewed and edited the output as needed and take full responsibility for the content of the published article.
